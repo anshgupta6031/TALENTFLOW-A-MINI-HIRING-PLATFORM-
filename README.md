@@ -1,6 +1,6 @@
-# HR Management System
+# TalentFlow - Mini Hiring Platform
 
-A modern, responsive HR management system built with React, TypeScript, and Tailwind CSS. This application provides comprehensive tools for managing candidates, assessments, and job postings.
+A modern, responsive hiring platform built with React, TypeScript, and Tailwind CSS. This application provides comprehensive tools for managing candidates, assessments, and job postings.
 
 ## Features
 
@@ -33,8 +33,8 @@ A modern, responsive HR management system built with React, TypeScript, and Tail
 
 1. Clone the repository:
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd hr-management-system
+git clone https://github.com/anshgupta6031/TALENTFLOW-A-MINI-HIRING-PLATFORM-.git
+cd TALENTFLOW-A-MINI-HIRING-PLATFORM-
 ```
 
 2. Install dependencies:
